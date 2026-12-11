@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carta Ñirrantal Patagonia</title>
+<meta name="claude:search" content="Carta digital del restorán Ñirrantal Patagonia para leer en el celular: principales, opciones veganas, picoteos para compartir, postres, coctelería, destilados, vinos, cervezas y bebidas, cada uno con su precio. Fondo verde bosque, logo crema con un ñirre y fotos de platos y cócteles. Es un menú de restaurante en línea, de los que se abren escaneando un código QR en la mesa.">
+<meta name="theme-color" content="#12251e">
+<meta name="description" content="Carta de Ñirrantal Patagonia, restorán: principales, opciones veganas, picoteos, postres, coctelería, vinos y cervezas con sus precios.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Carta Ñirrantal Patagonia">
+<meta property="og:description" content="Principales, opciones veganas, picoteos, postres, coctelería, vinos y cervezas.">
+<meta property="og:url" content="https://nirrantalpatagonia.github.io/">
+<meta property="og:image" content="https://nirrantalpatagonia.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: una carta de lodge patagónico, lujosa y tranquila
+   IDEA la carta impresa de un refugio de montaña: tinta crema y bronce sobre verde de bosque, con el ñirre del logo
+   PICTURE bosque con niebla bajo el logo, cordillera que se funde con la página; platos y cócteles en marcos de arco, como ventanas
+   COLOUR verde bosque #12251e de fondo, crema #efe8d8 para leer, bronce #c8a464 en precios y filetes, calafate #4a2443 solo en la tarjeta de la casa
+   TYPE Cormorant Garamond (como las letras del logo) + Jost (como "Restorán")
+   LAYOUT celular: portada, chips fijos, cada sección con foto y lista de precios; escritorio: foto fija a la izquierda y lista a la derecha */
+:root{color-scheme:dark;--bg:#12251e;--bg2:#183229;--ink:#efe8d8;--mute:#b3bfad;--oro:#c8a464;--linea:rgba(200,164,100,.3);--cal:#4a2443}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Jost,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(18px,5vw,env(safe-area-inset-left,0px));padding-right:max(18px,5vw,env(safe-area-inset-right,0px))}
+.hero{position:relative;height:clamp(440px,68svh,680px);display:grid;place-items:center;overflow:hidden;isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,37,30,.55) 0%,rgba(18,37,30,.35) 40%,rgba(18,37,30,.85) 85%,var(--bg) 100%)}
+.hero .marca{text-align:center;padding:0 24px 40px}
+.hero .logo{width:min(330px,76vw);margin:0 auto;filter:drop-shadow(0 2px 14px rgba(0,0,0,.45));animation:sube 1.4s ease-out both}
+.hero .anio{margin:14px 0 0;font:italic 500 clamp(20px,5vw,24px)/1.2 "Cormorant Garamond",Georgia,serif;color:var(--oro)}
+.cerros{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(60px,12vw,120px);z-index:0}
+@keyframes sube{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.chips{position:sticky;top:0;z-index:5;background:rgba(18,37,30,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.chips .scroll{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:10px max(18px,5vw);max-width:1180px;margin:0 auto}
+.chips .scroll::-webkit-scrollbar{display:none}
+.chips a{flex:none;text-decoration:none;font-size:14.5px;letter-spacing:.01em;padding:9px 15px;min-height:40px;border:1px solid var(--linea);border-radius:999px;color:var(--mute);white-space:nowrap}
+.chips a.on{background:var(--oro);border-color:var(--oro);color:#16241d;font-weight:500}
+.chips a:focus-visible,.gbtn:focus-visible,.gal:focus-visible,.pie a:focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+.sec{padding-block:clamp(40px,6vw,76px) 8px}
+.sec+.sec{border-top:1px solid rgba(200,164,100,.14)}
+.head{text-align:center;margin-bottom:26px}
+.head h2{margin:0;font:600 clamp(36px,8vw,48px)/1.05 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em;text-wrap:balance}
+.orn{display:block;width:150px;height:14px;margin:12px auto 0;color:var(--oro)}
+.nota{margin:12px auto 0;max-width:34em;color:var(--mute);font-size:15px;font-style:italic}
+.split{display:grid;gap:26px}
+.ph{margin:0}
+.arco{border-radius:50% 50% 16px 16px/32% 32% 16px 16px;overflow:hidden;border:1px solid var(--linea);padding:6px;background:var(--bg2)}
+.arco img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;border-radius:50% 50% 11px 11px/32% 32% 11px 11px}
+.ph .arco{width:min(100%,330px);aspect-ratio:4/5;margin:0 auto}
+.ph figcaption{text-align:center;margin-top:10px;font:italic 500 17px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--mute)}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px calc((100% - min(72vw,300px))/2) 4px;margin:0 0 6px}
+.gal::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(72vw,300px);scroll-snap-align:center;margin:0}
+.card .arco{aspect-ratio:4/5}
+.card figcaption{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;margin-top:10px;font:500 20px/1.2 "Cormorant Garamond",Georgia,serif}
+.card figcaption b{font-weight:600;color:var(--oro);white-space:nowrap;font-variant-numeric:lining-nums}
+.gctl{display:flex;justify-content:center;gap:8px;margin-bottom:22px}
+.gbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--linea);background:transparent;color:var(--oro);font-size:20px;cursor:pointer;display:grid;place-items:center}
+.gbtn:hover{background:rgba(200,164,100,.12)}
+.fichas{margin:8px 0 36px}
+.fhead{text-align:center;margin:0 auto 18px;max-width:30em}
+.fhead .et{margin:0;font:500 11.5px/1.4 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--oro)}
+.fhead h3{margin:6px 0 4px;font:600 clamp(30px,7vw,38px)/1.05 "Cormorant Garamond",Georgia,serif}
+.fhead p{margin:0;color:var(--mute);font-size:15px}
+.fhead p b{font:600 19px/1 "Cormorant Garamond",Georgia,serif;color:var(--oro);font-variant-numeric:lining-nums;white-space:nowrap}
+.fgrid{display:grid;gap:18px}
+.fw{display:grid}
+.ficha{border:1px solid var(--linea);border-radius:18px;padding:22px 20px 18px;background:var(--bg2);background:radial-gradient(120% 70% at 100% 0,color-mix(in srgb,var(--c) 15%,transparent),transparent 62%),var(--bg2)}
+.ficha .est{margin:0;font:500 11.5px/1.4 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--oro)}
+.ficha h4{margin:4px 0 0;font:600 42px/1 "Cormorant Garamond",Georgia,serif}
+.ficha .tag{margin:4px 0 0;font:italic 500 19px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--mute)}
+.ficha .gau{margin:14px 0 0;padding-left:14px;border-left:1px solid var(--oro);font:italic 500 17.5px/1.42 "Cormorant Garamond",Georgia,serif;color:#e4dccb}
+.ficha .fd{margin:12px 0 0;color:var(--mute);font-size:15px;line-height:1.5;font-weight:300}
+.perfil{margin:16px 0 0;display:grid;grid-template-columns:auto 1fr;gap:9px 16px;align-items:center}
+.perfil dt{font:500 11px/1 Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.perfil dd{margin:0;display:flex;gap:4px}
+.perfil i{flex:1;max-width:34px;height:4px;border-radius:2px;background:rgba(239,232,216,.14)}
+.perfil i.on{background:var(--oro)}
+.prot{margin:15px 0 0;font-size:15px}
+.prot span{display:block;margin-bottom:2px;font:500 11px/1.4 Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--oro)}
+.datos{margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(200,164,100,.22);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1.35fr);gap:6px;text-align:center}
+.datos b{display:flex;align-items:center;justify-content:center;gap:5px;font:600 22px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--oro);font-variant-numeric:lining-nums;white-space:nowrap}
+.datos small{display:block;margin-top:3px;font-size:11px;line-height:1.3;color:var(--mute);letter-spacing:.04em}
+.srm{width:11px;height:11px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px rgba(239,232,216,.35)}
+@media(max-width:360px){.datos{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:12px}.ficha{padding:20px 16px 16px}}
+.grp{break-inside:avoid;margin-bottom:22px}
+.grp h3{margin:0 0 6px;font:italic 500 22px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--oro)}
+ul{list-style:none;margin:0;padding:0}
+.it{padding:11px 0;border-bottom:1px solid rgba(239,232,216,.07);break-inside:avoid}
+.row{display:flex;align-items:baseline;gap:8px}
+.nm{font:600 21px/1.2 "Cormorant Garamond",Georgia,serif}
+.ld{flex:1;border-bottom:1px dotted rgba(200,164,100,.45);transform:translateY(-4px);min-width:16px}
+.pr{font:600 21px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--oro);white-space:nowrap;font-variant-numeric:lining-nums}
+.ds{margin:3px 0 0;color:var(--mute);font-size:15px;line-height:1.45;font-weight:300}
+.veg{display:inline-flex;align-items:center;gap:4px;margin-left:8px;font:500 12.5px/1 Jost,sans-serif;color:#9cc39a;vertical-align:2px;white-space:nowrap}
+.veg svg{width:13px;height:13px}
+.feat{display:grid;margin:0 0 30px;border-radius:18px;overflow:hidden;background:linear-gradient(140deg,#5a2c52,var(--cal) 55%,#2f1730);border:1px solid rgba(200,164,100,.35)}
+.feat .arco{margin:18px auto 0;width:min(76%,300px);aspect-ratio:4/5;background:rgba(0,0,0,.18)}
+.feat .tx{padding:20px 22px 24px}
+.feat .et{margin:0;font-size:14px;color:#e6c9de}
+.feat h3{margin:4px 0 6px;font:600 clamp(34px,8vw,44px)/1.05 "Cormorant Garamond",Georgia,serif}
+.feat p{margin:0}
+.feat .ley{margin-top:14px;padding-top:12px;border-top:1px solid rgba(239,232,216,.2);font:italic 500 18px/1.35 "Cormorant Garamond",Georgia,serif;color:#f1dceb}
+.feat .pr{display:inline-block;margin-top:10px;font-size:26px}
+.pie{position:relative;margin-top:56px;padding:clamp(70px,14vw,130px) 0 calc(36px + env(safe-area-inset-bottom,0px));text-align:center;isolation:isolate;overflow:hidden}
+.pie>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.pie::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--bg) 0%,rgba(18,37,30,.62) 32%,rgba(18,37,30,.9) 100%)}
+.pie .logo{width:min(210px,56vw);margin:0 auto 20px}
+.pie .links{display:flex;flex-direction:column;align-items:center;gap:10px}
+.pie a{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:10px 20px;border:1px solid rgba(200,164,100,.55);border-radius:999px;text-decoration:none;background:rgba(18,37,30,.55);font-size:15.5px}
+.pie a svg{width:20px;height:20px;color:var(--oro)}
+.pie .gr{margin:22px auto 0;max-width:26em;font:italic 500 19px/1.35 "Cormorant Garamond",Georgia,serif}
+.pie small{display:block;margin-top:26px;color:var(--mute);font-size:13px}
+@media(min-width:900px){
+  .split.con-foto{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start}
+  .split.con-foto .ph{position:sticky;top:92px}
+  .ph .arco{width:100%;max-width:440px}
+  .cols{columns:2;column-gap:56px}
+  .gal{overflow:visible;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);padding:2px;max-width:960px;margin-inline:auto}
+  .gal[data-n="2"]{max-width:640px}
+  .gctl{display:none}
+  .fgrid{grid-template-columns:1fr 1fr;gap:24px}
+  .ficha{padding:28px 30px 22px}
+  .feat{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}
+  .feat .arco{margin:26px;width:min(calc(100% - 52px),360px);justify-self:center}
+  .feat .tx{padding:28px 36px 28px 8px}
+}
+@media(prefers-reduced-motion:reduce){.hero .logo{animation:none}html{scroll-behavior:auto}}
+@media print{
+  @page{size:108mm 234mm;margin:0}
+  html,body{background:var(--bg);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .chips,.gctl{display:none}
+  .hero{height:234mm;min-height:0;break-after:page}
+  .hero .logo{animation:none}
+  .cerros{display:none}
+  .sec{padding-block:9mm 0}
+  .sec:first-child,#cocteleria{break-before:page;border:0}
+  .head{break-after:avoid;break-inside:avoid}
+  .gal{display:flex;flex-wrap:wrap;justify-content:center;overflow:visible;gap:10px;padding:0}
+  .card{flex:0 0 31%}
+  .gal[data-n="2"] .card,.gal[data-n="4"] .card{flex-basis:46%}
+  .card figcaption{flex-direction:column;align-items:center;gap:2px;font-size:15px;text-align:center}
+  .feat,.card,.ph,.ficha{break-inside:avoid}
+  #cervezas .wrap{display:flex;flex-direction:column}
+  .fichas{order:3;margin:0;padding-top:8mm}
+  .fhead{break-inside:avoid;break-after:avoid}
+  .fgrid{gap:0}
+  .fw{padding-top:6mm;break-inside:avoid}
+  .split{display:block}
+  .split .ph{margin-bottom:18px}
+  .ph .arco{width:56%}
+  .feat .arco{width:44%}
+  .grp{break-inside:auto}
+  .grp h3{break-after:avoid}
+  .pie{break-before:page;height:234mm;margin:0;display:flex;flex-direction:column;justify-content:center}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="fotos/bosque.jpg" alt="">
+  <div class="marca">
+    <h1 style="margin:0"><img class="logo" src="logo-crema.png" alt="Ñirrantal Patagonia, restorán"></h1>
+    <p class="anio">Carta 2026 – 2027</p>
+  </div>
+  <svg class="cerros" viewBox="0 0 400 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 52 L34 30 L52 40 L82 14 L104 34 L124 26 L150 44 L178 18 L196 30 L214 22 L240 46 L268 20 L290 36 L318 12 L342 34 L366 28 L400 44 V80 H0Z" fill="#12251e" opacity=".45"/>
+    <path d="M0 62 L28 48 L60 58 L92 38 L120 54 L154 42 L186 58 L222 40 L250 56 L284 44 L312 58 L346 46 L376 56 L400 50 V80 H0Z" fill="#12251e" opacity=".75"/>
+    <path d="M0 72 L40 64 L84 70 L130 62 L176 70 L220 63 L268 71 L316 64 L360 70 L400 66 V80 H0Z" fill="#12251e"/>
+  </svg>
+</header>
+
+<nav class="chips" aria-label="Secciones de la carta"><div class="scroll" id="chips"></div></nav>
+
+<main id="carta"></main>
+
+<footer class="pie">
+  <img src="fotos/lago.jpg" alt="">
+  <div class="wrap">
+    <img class="logo" src="logo-crema.png" alt="Ñirrantal Patagonia">
+    <div class="links">
+      <a href="https://www.instagram.com/nirrantal_patagoniaaa/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>
+        @nirrantal_patagoniaaa
+      </a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%91irrantal%20Patagonia" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>
+        Ñirrantal Patagonia en Google
+      </a>
+    </div>
+    <p class="gr">Déjanos tu comentario en Google: queremos saber cómo fue tu experiencia.</p>
+    <small>Precios en pesos chilenos. Algunas imágenes son referenciales.</small>
+  </div>
+</footer>
+
+<script>
+{
+const C = [
+ {id:'principales', t:'Principales', chip:'Principales', nota:'Puedes cambiar salsas y acompañamientos como prefieras.',
+  foto:['lomo-mostaza','Lomo a la mostaza'],
+  g:[{i:[
+   ['Carne a la olla',19500,'Carne en cocción lenta con salsa de champiñones al vino carmenere, acompañada de pastelera de choclo con albahaca.'],
+   ['Salmón a la plancha',19500,'En salsa de alcaparras, acompañado de verduras salteadas.'],
+   ['Reineta',19500,'Con la salsa y el acompañamiento que prefieras.'],
+   ['Lomo a la mostaza',20500,'Lomo de vacuno con salsa a la mostaza, acompañado de papas rústicas.'],
+   ['Lomo a lo pobre',18500,'Lomo de vacuno con cebollas salteadas y 2 huevos fritos, acompañado de papas fritas.'],
+   ['Escalopines de pollo',17500,'Sobre salsa a la pimienta negra ahumada, acompañados de puré.'],
+   ['Sopa de vacuno',10000,'Con verduras, papas y arroz.']]}]},
+ {id:'vegano', t:'Opción vegana', chip:'Veganos', foto:['lentejas','Lentejas thai'],
+  g:[{i:[
+   ['Verduras al curry',16500,'Verduras salteadas en salsa de curry, acompañadas de arroz blanco.','v'],
+   ['Lentejas thai',16500,'Con sofrito de verduras y leche de coco, acompañadas de arroz blanco.','v'],
+   ['Croquetas de papa o quinoa',18500,'Con espinaca y verduras, en salsa de champiñones, acompañadas de arroz y maíz al ajonjolí.','v'],
+   ['Crema de verduras',10000,'Con leche de coco y jengibre.','v']]}]},
+ {id:'menus', t:'Menús', chip:'Menús', nota:'Cambian día a día: consulta con tu garzón qué hay disponible.',
+  g:[{i:[
+   ['Menú completo',15500,'Entrada, plato de fondo y postre.'],
+   ['Menú vegetariano',15500,'Entrada, plato de fondo vegetariano y postre.']]}]},
+ {id:'picoteos', t:'Picoteos para 2', chip:'Picoteos',
+  g:[{i:[
+   ['Tabla Ñirrantal',21000,'Papas fritas, pollo y champiñones en salsa de vino, tocino crocante y aritos de cebolla.'],
+   ['Pichanga Ñirrantal',21000,'Papas fritas, chorizo, salchicha, carne mechada, aritos de cebolla, cubos de queso y pickles.'],
+   ['Papas bravas y chorizo',17500,'Papas fritas, salsa de queso picante, chorizo y aritos de cebolla.'],
+   ['Salchipapas y aros de cebolla',14500,'Papas fritas, salchichas salteadas y aros de cebolla.'],
+   ['Papas fritas para 2',9000,'']]}]},
+ {id:'ninos', t:'Niños y extras', chip:'Niños y extras',
+  g:[{h:'Menú niños',i:[
+   ['Menú niños',12000,'Arroz o papas fritas, 2 salchichas o pechuga a la plancha y huevo frito.']]},
+   {h:'Para acompañar',i:[
+   ['Porción extra de acompañamiento',4500,'Arroz, ensalada, verduras salteadas, papas rústicas o papas fritas.'],
+   ['Ensalada mixta grande',9000,''],
+   ['Porción 2 huevos fritos',3000,''],
+   ['Pan extra',500,'Precio por unidad.']]}]},
+ {id:'dulces', t:'Algo dulce', chip:'Dulces',
+  g:[{i:[
+   ['Brownie',8000,'Con helado y salsa de frutos rojos.'],
+   ['Waffle con helado',7500,'Con helado y salsa de frutos rojos.'],
+   ['Panqueque con helado',7500,'Un crep relleno con manjar, acompañado de helado.'],
+   ['Creps con manjar',6500,'Dos creps rellenos con manjar.'],
+   ['Copa de helado',4000,'Tres bolas de helado. Consulta los sabores disponibles.'],
+   ['Tarta del día',4000,''],
+   ['Café helado',4000,'']]}]},
+ {id:'cocteleria', t:'Coctelería', chip:'Coctelería', feat:true,
+  gal:[['el-cazador','El Cazador'],['espresso-martini','Espresso martini'],['mojito-sabores','Mojito sabores']],
+  g:[{h:'Sours',i:[
+   ['Pisco sour',5000,'Pisco chileno, limón y almíbar.'],
+   ['Sour calafate',5500,'Pisco chileno, pulpa de calafate y limón.'],
+   ['Amaretto sour',5500,'Amaretto, limón y clara de huevo.']]},
+   {h:'Mojitos',i:[
+   ['Mojito cubano tradicional',6000,'Ron blanco, limón, hierbabuena y soda.'],
+   ['Mojito sabores',7000,'Frambuesa, frutilla, mango o maracuyá.'],
+   ['Mojito Malibú',7500,'Malibú, crema de coco, limón y hierbabuena.'],
+   ['Mojito Jäger',8000,'Jägermeister, limón, hierbabuena y soda.'],
+   ['Caipiroska',6000,'Vodka, limón y azúcar.']]},
+   {h:'Gin',i:[
+   ['Gin tonic de pepino',7000,'Gin, tónica y pepino fresco.'],
+   ['Gin tonic frutos rojos',7500,'Gin, tónica, frambuesas y frutillas.'],
+   ['Tropical gin',7500,'Gin, maracuyá, limón y tónica.'],
+   ['El Cazador',7500,'Con gin Entrevero.'],
+   ['Tom Collins',6500,'Gin Old Tom, limón, almíbar y soda.']]},
+   {h:'Spritz y aperitivos',i:[
+   ['Aperol spritz',7000,'Aperol, espumante y soda.'],
+   ['Ramazzotti tonic',7000,''],
+   ['St-Germain spritz',7000,'Licor de flor de saúco, espumante y soda.'],
+   ['Sangría',6500,'Vino tinto, jugo de naranja, manzana y soda.']]},
+   {h:'Clásicos',i:[
+   ['Negroni',7500,'Gin, Campari y vermut rojo.'],
+   ['Espresso martini',6500,'Vodka, licor de café y espresso.'],
+   ['Daiquiri clásico',6000,'Ron blanco, limón y almíbar.'],
+   ['Piña colada',7500,'Ron blanco, jugo de piña y crema de coco.'],
+   ['Moscow mule',7000,'Vodka, ginger beer y limón.']]}]},
+ {id:'destilados', t:'Barra de destilados', chip:'Destilados', nota:'La piscola y los cortos incluyen bebida.',
+  g:[{i:[
+   ['Piscola Nobel',6000,''],
+   ['Whiskey simple',6500,''],
+   ['Fernet corto',6500,''],
+   ['Jäger corto',6500,''],
+   ['Ron corto',6000,''],
+   ['Vodka corto',6000,''],
+   ['Bajativo menta-manzanilla',3500,'']]}]},
+ {id:'vinos', t:'Vinos', chip:'Vinos', foto:['vino','Copa de vino tinto'],
+  g:[{i:[
+   ['Botella varietal Misiones de Rengo',16000,'Chardonnay, Sauvignon Blanc, Carmenere o Cabernet Sauvignon.'],
+   ['Botella reserva Tarapacá',18000,'Chardonnay, Sauvignon Blanc, Carmenere o Cabernet Sauvignon.'],
+   ['Botella gran reserva Tarapacá',21000,'Carmenere o Cabernet Sauvignon.'],
+   ['Copa de vino varietal',4000,'Chardonnay, Sauvignon Blanc, Carmenere o Cabernet Sauvignon.']]}]},
+ {id:'cervezas', t:'Cervezas', chip:'Cervezas',
+  gal:[['cerveza','Schop regional Arisca 500 cc'],['michelada','Michelada']],
+  fichas:{et:'Cerveza gaucha · Coyhaique, Aysén', t:'Schop Arisca', p:'Sin filtrar, servida en schop de 500 cc', precio:'Schop regional Arisca 500 cc', b:[
+   {n:'Baya', est:'American Wheat', tag:'Dorada, fresca y cítrica', c:'#ffd878', perfil:[3,1,2], prot:'Trigo · lúpulo Cascade', gl:'5,1°', ibu:15, srm:2, temp:'4–6 °C',
+    gau:'Este parejero es una cerveza mansa, liguera y de buen carácter. Si usted amigo es un gaucho baquiano, dele rienda y sáquele trote, que en ella llegará a cualquier lugar.',
+    fd:'Cerveza de trigo con balance hacia el grano, textura ligera y amargor bajo. El lúpulo Cascade aporta notas cítricas y un recuerdo a mandarina.'},
+   {n:'Alazana', est:'American Pale Ale', tag:'Ámbar, tropical y expresiva', c:'#f39c00', perfil:[2,3,2], prot:'Lúpulos Citra y Mosaic', gl:'7,6°', ibu:40, srm:7, temp:'6–8 °C',
+    gau:'Este pingo es una cerveza trabajada, traqueadora y de buena rienda. Aunque se deja montar, debo advertirle amigo que luego de largas horas de trotes y galopes de seguro terminarás comprando terreno en algún lugar.',
+    fd:'Cerveza balanceada hacia el lúpulo, con aromas a mango, pomelo y maracuyá. De cuerpo ligero, amargor medio y final aromático.'}]},
+  g:[{i:[
+   ['Schop regional Arisca 500 cc',6000,'Baya o Alazana.'],
+   ['Cerveza',4000,'Lager, Ale o Calafate.'],
+   ['Cerveza zero',4000,'']]},
+   {h:'Agrégale a tu cerveza',i:[
+   ['Chelada',1500,'Limón y sal.'],
+   ['Michelada',1500,'Limón, salsa inglesa, salsa picante y borde de sal con ají.'],
+   ['Michelada mexicana',2000,'Con Clamato, limón, salsas y borde de sal con ají.'],
+   ['Michelada de mango',2000,'Pulpa de mango, limón y borde de sal con ají.'],
+   ['Michelada de maracuyá',2000,'Pulpa de maracuyá, limón y borde de sal con ají.']]}]},
+ {id:'bebidas', t:'Jugos y bebidas', chip:'Bebidas',
+  g:[{i:[
+   ['Jugo natural',4000,'Frambuesa, frutos rojos, maracuyá, chirimoya o mango. Puedes agregarle menta.'],
+   ['Limonada',4000,'Tradicional, con menta o con menta y jengibre.'],
+   ['Bebidas',3000,'Coca-Cola, Fanta, Sprite, Pepsi o tónica. También en versión zero.'],
+   ['Agua mineral',3000,'Con o sin gas.'],
+   ['Red Bull',3500,'Tropical, Dragon Fruit, Pomelo o Sandía.'],
+   ['Vaso de agua',500,'Con o sin hielo.']]}]},
+ {id:'cafe', t:'Café y té', chip:'Café y té',
+  g:[{i:[
+   ['Espresso',3000,''],
+   ['Americano',3000,''],
+   ['Capuchino',4000,''],
+   ['Café instantáneo',2000,''],
+   ['Té',1500,'']]}]}
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => '$' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const precio = nombre => { for (const s of C) for (const g of s.g) for (const it of g.i) if (it[0] === nombre) return it[1]; return null; };
+const hoja = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M14 2C7 2 2.5 5.5 2.5 10.5c0 1.3.4 2.4 1 3.3C5 9.5 8 7 11 5.8 8.4 7.5 6.2 10 5 13.6c.9.4 1.8.6 2.7.6C12 14.2 14 9 14 2z" fill="currentColor"/></svg>';
+const orn = '<svg class="orn" viewBox="0 0 150 14" aria-hidden="true"><path d="M0 7H62M88 7H150" stroke="currentColor" stroke-width="1"/><path d="M75 1.5L80.5 7 75 12.5 69.5 7z" fill="currentColor"/></svg>';
+const foto = (f, alt, pos) => `<img src="fotos/${f}.jpg" alt="${esc(alt)}" loading="lazy" decoding="async"${pos ? ` style="object-position:${pos}"` : ''}>`;
+
+const item = ([n, p, d, f]) => `<li class="it"><div class="row"><span class="nm">${esc(n)}${f === 'v' ? `<span class="veg">${hoja}Vegano</span>` : ''}</span><span class="ld"></span><span class="pr">${fmt(p)}</span></div>${d ? `<p class="ds">${esc(d)}</p>` : ''}</li>`;
+const grupos = s => s.g.map(g => `<div class="grp">${g.h ? `<h3>${esc(g.h)}</h3>` : ''}<ul>${g.i.map(item).join('')}</ul></div>`).join('');
+const galeria = s => `<div class="gal" id="gal-${s.id}" data-n="${s.gal.length}" tabindex="0" aria-label="Fotos de ${esc(s.t)}">${s.gal.map(([f, n, pos]) => `<figure class="card"><div class="arco">${foto(f, n, pos)}</div><figcaption><span>${esc(n)}</span>${precio(n) ? `<b>${fmt(precio(n))}</b>` : ''}</figcaption></figure>`).join('')}</div>
+  <div class="gctl"><button class="gbtn" type="button" data-g="gal-${s.id}" data-d="-1" aria-label="Foto anterior">&#8249;</button><button class="gbtn" type="button" data-g="gal-${s.id}" data-d="1" aria-label="Foto siguiente">&#8250;</button></div>`;
+const nivel = (nombre, n) => `<dt>${nombre}</dt><dd role="img" aria-label="${nombre}: ${n} de 5">${[1, 2, 3, 4, 5].map(k => `<i${k <= n ? ' class="on"' : ''}></i>`).join('')}</dd>`;
+const ficha = b => `<div class="fw"><article class="ficha" style="--c:${b.c}"><p class="est">${esc(b.est)}</p><h4>${esc(b.n)}</h4><p class="tag">${esc(b.tag)}</p><p class="gau">${esc(b.gau)}</p><p class="fd">${esc(b.fd)}</p><dl class="perfil">${nivel('Malta', b.perfil[0])}${nivel('Amargor', b.perfil[1])}${nivel('Cuerpo', b.perfil[2])}</dl><p class="prot"><span>Ingrediente protagonista</span>${esc(b.prot)}</p><div class="datos"><div><b>${b.gl}</b><small>Alcohol</small></div><div><b>${b.ibu}</b><small>IBU</small></div><div><b><i class="srm" aria-hidden="true"></i>${b.srm}</b><small>Color (SRM)</small></div><div><b>${b.temp}</b><small>Servir a</small></div></div></article></div>`;
+const fichas = f => `<div class="fichas"><div class="fhead"><p class="et">${esc(f.et)}</p><h3>${esc(f.t)}</h3><p>${esc(f.p)} · <b>${fmt(precio(f.precio))}</b></p></div><div class="fgrid">${f.b.map(ficha).join('')}</div></div>`;
+const destacado = `<article class="feat"><div class="arco">${foto('calafate-sour', 'Sour calafate', '50% 45%')}</div><div class="tx"><p class="et">De la casa</p><h3>Sour calafate</h3><p>Pisco chileno, pulpa de calafate y limón.</p><span class="pr">${fmt(precio('Sour calafate'))}</span><p class="ley">Dice la leyenda patagónica que quien come calafate, siempre regresa.</p></div></article>`;
+
+document.getElementById('carta').innerHTML = C.map(s => {
+  const head = `<div class="head"><h2>${esc(s.t)}</h2>${orn}${s.nota ? `<p class="nota">${esc(s.nota)}</p>` : ''}</div>`;
+  let cuerpo;
+  if (s.foto) cuerpo = `<div class="split con-foto"><figure class="ph"><div class="arco">${foto(s.foto[0], s.foto[1], s.foto[2])}</div><figcaption>${esc(s.foto[1])}</figcaption></figure><div>${grupos(s)}</div></div>`;
+  else cuerpo = `${s.feat ? destacado : ''}${s.gal ? galeria(s) : ''}${s.fichas ? fichas(s.fichas) : ''}<div class="${s.g.length > 1 || s.g[0].i.length > 5 ? 'cols' : ''}">${grupos(s)}</div>`;
+  return `<section class="sec" id="${s.id}" aria-labelledby="t-${s.id}"><div class="wrap">${head.replace('<h2>', `<h2 id="t-${s.id}">`)}${cuerpo}</div></section>`;
+}).join('');
+
+const chips = document.getElementById('chips');
+chips.innerHTML = C.map(s => `<a href="#${s.id}" data-id="${s.id}">${esc(s.chip)}</a>`).join('');
+
+const ir = id => { const el = document.getElementById(id); if (!el) return; el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); try { history.replaceState(null, '', '#' + id); } catch (e) {} };
+chips.addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); ir(a.dataset.id); });
+
+const marcar = id => {
+  for (const a of chips.children) {
+    const on = a.dataset.id === id;
+    a.classList.toggle('on', on);
+    if (on) chips.scrollTo({left: a.offsetLeft - chips.clientWidth / 2 + a.offsetWidth / 2, behavior: 'smooth'});
+  }
+};
+const vigia = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) marcar(e.target.id); }, {rootMargin: '-40% 0px -55% 0px'});
+document.querySelectorAll('.sec').forEach(s => vigia.observe(s));
+
+const mover = (g, d) => { const c = g.querySelector('.card'); if (c) g.scrollBy({left: d * (c.offsetWidth + 14), behavior: 'smooth'}); };
+document.addEventListener('click', e => { const b = e.target.closest('.gbtn'); if (b) mover(document.getElementById(b.dataset.g), +b.dataset.d); });
+document.querySelectorAll('.gal').forEach(g => g.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); mover(g, e.key === 'ArrowRight' ? 1 : -1); }
+}));
+
+const h = location.hash.slice(1);
+if (h && document.getElementById(h)) setTimeout(() => ir(h), 60);
+}
+</script>
+</body>
+</html>
