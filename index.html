@@ -70,6 +70,14 @@ a{color:inherit}
 .gctl{display:flex;justify-content:center;gap:8px;margin-bottom:22px}
 .gbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--linea);background:transparent;color:var(--oro);font-size:20px;cursor:pointer;display:grid;place-items:center}
 .gbtn:hover{background:rgba(200,164,100,.12)}
+.autor{margin:2px 0 34px;padding:24px 20px 8px;border:1px solid rgba(200,164,100,.45);border-radius:18px;background:var(--bg2);background:linear-gradient(165deg,rgba(200,164,100,.11),rgba(200,164,100,0) 42%),var(--bg2)}
+.ahead{text-align:center;margin-bottom:6px}
+.ahead .et{margin:0;font:500 11.5px/1.4 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--oro)}
+.ahead h3{margin:6px 0 0;font:600 clamp(30px,7vw,38px)/1.05 "Cormorant Garamond",Georgia,serif}
+.ahead .orn{margin:10px auto 0}
+.autor .it:last-child{border-bottom:0}
+.autor .an{margin:4px 0 0;font:italic 500 16.5px/1.35 "Cormorant Garamond",Georgia,serif;color:#e4dccb}
+.fhead .arisca{display:block;width:min(46vw,190px);height:auto;margin:0 auto 16px}
 .fichas{margin:8px 0 36px}
 .fhead{text-align:center;margin:0 auto 18px;max-width:30em}
 .fhead .et{margin:0;font:500 11.5px/1.4 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--oro)}
@@ -132,6 +140,8 @@ ul{list-style:none;margin:0;padding:0}
   .gal{overflow:visible;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);padding:2px;max-width:960px;margin-inline:auto}
   .gal[data-n="2"]{max-width:640px}
   .gctl{display:none}
+  .autor{max-width:760px;margin-inline:auto;padding:30px 36px 12px}
+  .fhead .arisca{width:210px}
   .fgrid{grid-template-columns:1fr 1fr;gap:24px}
   .ficha{padding:28px 30px 22px}
   .feat{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}
@@ -151,12 +161,15 @@ ul{list-style:none;margin:0;padding:0}
   .head{break-after:avoid;break-inside:avoid}
   .gal{display:flex;flex-wrap:wrap;justify-content:center;overflow:visible;gap:10px;padding:0}
   .card{flex:0 0 31%}
-  .gal[data-n="2"] .card,.gal[data-n="4"] .card{flex-basis:46%}
+  .gal[data-n="2"] .card{flex-basis:46%}
+  .gal[data-n="4"] .card{flex-basis:38%}
   .card figcaption{flex-direction:column;align-items:center;gap:2px;font-size:15px;text-align:center}
-  .feat,.card,.ph,.ficha{break-inside:avoid}
+  .feat,.card,.ph,.ficha,.autor{break-inside:avoid}
   #cervezas .wrap{display:flex;flex-direction:column}
   .fichas{order:3;margin:0;padding-top:8mm}
   .fhead{break-inside:avoid;break-after:avoid}
+  .fhead .arisca{width:30mm;margin-bottom:10px}
+  .it{padding:9px 0}
   .fgrid{gap:0}
   .fw{padding-top:6mm;break-inside:avoid}
   .split{display:block}
@@ -210,7 +223,7 @@ ul{list-style:none;margin:0;padding:0}
 {
 const C = [
  {id:'principales', t:'Principales', chip:'Principales', nota:'Puedes cambiar salsas y acompañamientos como prefieras.',
-  foto:['lomo-mostaza','Lomo a la mostaza'],
+  foto:['salmon','Salmón a la plancha'],
   g:[{i:[
    ['Carne a la olla',19500,'Carne en cocción lenta con salsa de champiñones al vino carmenere, acompañada de pastelera de choclo con albahaca.'],
    ['Salmón a la plancha',19500,'En salsa de alcaparras, acompañado de verduras salteadas.'],
@@ -255,7 +268,11 @@ const C = [
    ['Tarta del día',4000,''],
    ['Café helado',4000,'']]}]},
  {id:'cocteleria', t:'Coctelería', chip:'Coctelería', feat:true,
-  gal:[['el-cazador','El Cazador'],['espresso-martini','Espresso martini'],['mojito-sabores','Mojito sabores']],
+  autor:[
+   ['Pasión patagona',7500,'Pisco Malpaso vainilla, tropical, pulpa de maracuyá y esencia de vainilla.','Nuestra versión del Pornstar.'],
+   ['Indómito gin',7500,'Gin Entrevero, Jägermeister, miel, limón y tónica.']],
+   // Entre Castillo y Tranquilo, $8.000: 'Pisco Nobel añejado, pulpa de murtilla, naranja, gin Entrevero y tónica.' (fuera hasta que haya murtilla)
+  gal:[['pasion-patagona','Pasión patagona'],['indomito-gin','Indómito gin'],['espresso-martini','Espresso martini'],['mojito-sabores','Mojito sabores']],
   g:[{h:'Sours',i:[
    ['Pisco sour',5000,'Pisco chileno, limón y almíbar.'],
    ['Sour calafate',5500,'Pisco chileno, pulpa de calafate y limón.'],
@@ -270,7 +287,6 @@ const C = [
    ['Gin tonic de pepino',7000,'Gin, tónica y pepino fresco.'],
    ['Gin tonic frutos rojos',7500,'Gin, tónica, frambuesas y frutillas.'],
    ['Tropical gin',7500,'Gin, maracuyá, limón y tónica.'],
-   ['El Cazador',7500,'Con gin Entrevero.'],
    ['Tom Collins',6500,'Gin Old Tom, limón, almíbar y soda.']]},
    {h:'Spritz y aperitivos',i:[
    ['Aperol spritz',7000,'Aperol, espumante y soda.'],
@@ -294,13 +310,12 @@ const C = [
    ['Bajativo menta-manzanilla',3500,'']]}]},
  {id:'vinos', t:'Vinos', chip:'Vinos', foto:['vino','Copa de vino tinto'],
   g:[{i:[
-   ['Botella varietal Misiones de Rengo',16000,'Chardonnay, Sauvignon Blanc, Carmenere o Cabernet Sauvignon.'],
-   ['Botella reserva Tarapacá',18000,'Chardonnay, Sauvignon Blanc, Carmenere o Cabernet Sauvignon.'],
-   ['Botella gran reserva Tarapacá',21000,'Carmenere o Cabernet Sauvignon.'],
+   ['Botella varietal',16000,'Chardonnay, Sauvignon Blanc, Carmenere o Cabernet Sauvignon.'],
+   ['Botella reserva',18000,'Chardonnay, Sauvignon Blanc, Carmenere o Cabernet Sauvignon.'],
+   ['Botella gran reserva',21000,'Carmenere o Cabernet Sauvignon.'],
    ['Copa de vino varietal',4000,'Chardonnay, Sauvignon Blanc, Carmenere o Cabernet Sauvignon.']]}]},
  {id:'cervezas', t:'Cervezas', chip:'Cervezas',
-  gal:[['cerveza','Schop regional Arisca 500 cc'],['michelada','Michelada']],
-  fichas:{et:'Cerveza gaucha · Coyhaique, Aysén', t:'Schop Arisca', p:'Sin filtrar, servida en schop de 500 cc', precio:'Schop regional Arisca 500 cc', b:[
+  fichas:{alt:'Arisca, cerveza gaucha. Lago General Carrera, Patagonia, Aysén', p:'Sin filtrar, servida en schop de 500 cc', precio:'Schop regional Arisca 500 cc', b:[
    {n:'Baya', est:'American Wheat', tag:'Dorada, fresca y cítrica', c:'#ffd878', perfil:[3,1,2], prot:'Trigo · lúpulo Cascade', gl:'5,1°', ibu:15, srm:2, temp:'4–6 °C',
     gau:'Este parejero es una cerveza mansa, liguera y de buen carácter. Si usted amigo es un gaucho baquiano, dele rienda y sáquele trote, que en ella llegará a cualquier lugar.',
     fd:'Cerveza de trigo con balance hacia el grano, textura ligera y amargor bajo. El lúpulo Cascade aporta notas cítricas y un recuerdo a mandarina.'},
@@ -329,14 +344,14 @@ const C = [
   g:[{i:[
    ['Espresso',3000,''],
    ['Americano',3000,''],
-   ['Capuchino',4000,''],
+   ['Cappuccino',4000,''],
    ['Café instantáneo',2000,''],
    ['Té',1500,'']]}]}
 ];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = n => '$' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
-const precio = nombre => { for (const s of C) for (const g of s.g) for (const it of g.i) if (it[0] === nombre) return it[1]; return null; };
+const precio = nombre => { for (const s of C) for (const it of [...s.g.flatMap(g => g.i), ...(s.autor || [])]) if (it[0] === nombre) return it[1]; return null; };
 const hoja = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M14 2C7 2 2.5 5.5 2.5 10.5c0 1.3.4 2.4 1 3.3C5 9.5 8 7 11 5.8 8.4 7.5 6.2 10 5 13.6c.9.4 1.8.6 2.7.6C12 14.2 14 9 14 2z" fill="currentColor"/></svg>';
 const orn = '<svg class="orn" viewBox="0 0 150 14" aria-hidden="true"><path d="M0 7H62M88 7H150" stroke="currentColor" stroke-width="1"/><path d="M75 1.5L80.5 7 75 12.5 69.5 7z" fill="currentColor"/></svg>';
 const foto = (f, alt, pos) => `<img src="fotos/${f}.jpg" alt="${esc(alt)}" loading="lazy" decoding="async"${pos ? ` style="object-position:${pos}"` : ''}>`;
@@ -347,14 +362,15 @@ const galeria = s => `<div class="gal" id="gal-${s.id}" data-n="${s.gal.length}"
   <div class="gctl"><button class="gbtn" type="button" data-g="gal-${s.id}" data-d="-1" aria-label="Foto anterior">&#8249;</button><button class="gbtn" type="button" data-g="gal-${s.id}" data-d="1" aria-label="Foto siguiente">&#8250;</button></div>`;
 const nivel = (nombre, n) => `<dt>${nombre}</dt><dd role="img" aria-label="${nombre}: ${n} de 5">${[1, 2, 3, 4, 5].map(k => `<i${k <= n ? ' class="on"' : ''}></i>`).join('')}</dd>`;
 const ficha = b => `<div class="fw"><article class="ficha" style="--c:${b.c}"><p class="est">${esc(b.est)}</p><h4>${esc(b.n)}</h4><p class="tag">${esc(b.tag)}</p><p class="gau">${esc(b.gau)}</p><p class="fd">${esc(b.fd)}</p><dl class="perfil">${nivel('Malta', b.perfil[0])}${nivel('Amargor', b.perfil[1])}${nivel('Cuerpo', b.perfil[2])}</dl><p class="prot"><span>Ingrediente protagonista</span>${esc(b.prot)}</p><div class="datos"><div><b>${b.gl}</b><small>Alcohol</small></div><div><b>${b.ibu}</b><small>IBU</small></div><div><b><i class="srm" aria-hidden="true"></i>${b.srm}</b><small>Color (SRM)</small></div><div><b>${b.temp}</b><small>Servir a</small></div></div></article></div>`;
-const fichas = f => `<div class="fichas"><div class="fhead"><p class="et">${esc(f.et)}</p><h3>${esc(f.t)}</h3><p>${esc(f.p)} · <b>${fmt(precio(f.precio))}</b></p></div><div class="fgrid">${f.b.map(ficha).join('')}</div></div>`;
-const destacado = `<article class="feat"><div class="arco">${foto('calafate-sour', 'Sour calafate', '50% 45%')}</div><div class="tx"><p class="et">De la casa</p><h3>Sour calafate</h3><p>Pisco chileno, pulpa de calafate y limón.</p><span class="pr">${fmt(precio('Sour calafate'))}</span><p class="ley">Dice la leyenda patagónica que quien come calafate, siempre regresa.</p></div></article>`;
+const fichas = f => `<div class="fichas"><div class="fhead"><img class="arisca" src="arisca-logo.png" alt="${esc(f.alt)}" width="594" height="843" loading="lazy" decoding="async"><p>${esc(f.p)} · <b>${fmt(precio(f.precio))}</b></p></div><div class="fgrid">${f.b.map(ficha).join('')}</div></div>`;
+const autor = a => `<div class="autor"><div class="ahead"><p class="et">Creaciones de la casa</p><h3>Tragos de autor</h3>${orn}</div><ul>${a.map(([n, p, d, nota]) => item([n, p, d]).replace(/<\/li>$/, `${nota ? `<p class="an">${esc(nota)}</p>` : ''}</li>`)).join('')}</ul></div>`;
+const destacado = `<article class="feat"><div class="arco">${foto('calafate-sour', 'Sour calafate')}</div><div class="tx"><p class="et">De la casa</p><h3>Sour calafate</h3><p>Pisco chileno, pulpa de calafate y limón.</p><span class="pr">${fmt(precio('Sour calafate'))}</span><p class="ley">Dice la leyenda patagónica que quien come calafate, siempre regresa.</p></div></article>`;
 
 document.getElementById('carta').innerHTML = C.map(s => {
   const head = `<div class="head"><h2>${esc(s.t)}</h2>${orn}${s.nota ? `<p class="nota">${esc(s.nota)}</p>` : ''}</div>`;
   let cuerpo;
   if (s.foto) cuerpo = `<div class="split con-foto"><figure class="ph"><div class="arco">${foto(s.foto[0], s.foto[1], s.foto[2])}</div><figcaption>${esc(s.foto[1])}</figcaption></figure><div>${grupos(s)}</div></div>`;
-  else cuerpo = `${s.feat ? destacado : ''}${s.gal ? galeria(s) : ''}${s.fichas ? fichas(s.fichas) : ''}<div class="${s.g.length > 1 || s.g[0].i.length > 5 ? 'cols' : ''}">${grupos(s)}</div>`;
+  else cuerpo = `${s.feat ? destacado : ''}${s.gal ? galeria(s) : ''}${s.autor ? autor(s.autor) : ''}${s.fichas ? fichas(s.fichas) : ''}<div class="${s.g.length > 1 || s.g[0].i.length > 5 ? 'cols' : ''}">${grupos(s)}</div>`;
   return `<section class="sec" id="${s.id}" aria-labelledby="t-${s.id}"><div class="wrap">${head.replace('<h2>', `<h2 id="t-${s.id}">`)}${cuerpo}</div></section>`;
 }).join('');
 
